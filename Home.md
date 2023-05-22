@@ -16,7 +16,7 @@ For information on how to use MachTarok, see https://machtarok.com/learn
 - Add animations & sounds
 ### August
 - Finishing touches before release (saved settings, preferred versions)
-- Finishing touches before release (translations, alternate decks)
-Full release
+- Finishing touches before release (translations, alternate decks)\
+**Full release**
 ### September
 Receive feedback and adjust
