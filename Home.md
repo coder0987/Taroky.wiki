@@ -4,21 +4,18 @@ For information on the variation of Taroky played, see https://en.wikipedia.org/
 
 For information on how to use MachTarok, see https://machtarok.com/learn
 
-## Roadmap (2023)
-### May
-- Add a separate AI project
-- Plan graphic styling for finalization
-### June
-- Finish standard AI and begin deep learning / ELO rating
-- Redesign the table system and begin finalization
-### July
-- Copmlete ELO / ranked matches and deep learning AI
-- Add animations & sounds
-### August
-- Finishing touches before release (saved settings, preferred versions)
-- Finishing touches before release (translations, alternate decks)
+## Roadmap (2025)
+### October
+- Create React components
+- Porting MachSSO to React
+### November
+- React structure created
+- More React components
+### December
+- Finish React frontend
+- Migrate live site
 
 **Full release**
 
-### September
+### TBD
 Receive feedback and adjust
